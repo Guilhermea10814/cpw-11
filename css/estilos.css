@@ -2,9 +2,8 @@ body {
   background-color: #ffffff;
   color: #000000;
   font-family: Arial, sans-serif;
-  margin: 30px;
+  margin: 0px;
 }
-
 
 
 a {
@@ -17,6 +16,8 @@ a {
   border: 0px solid #ffffff;
   margin-bottom: 16px;
   border-radius: 12px;
+  margin-left: 20px;
+  margin-top: 20px;
 }
 
 .ulnav ul{
@@ -52,6 +53,7 @@ a {
 
 #figurainicial {
   border-radius: 12px;
+  margin-left: 20px;
 }
 figure{
   margin-left: 0px;
@@ -66,7 +68,7 @@ figure{
 }
 .introducao-texto {
   text-align: center;
-  margin-left: 140px;
+  margin-left: 200px;
   margin-top: 200px;
 }
 .lista-atividades {
@@ -93,4 +95,13 @@ figure{
   flex: 1 1 220px;
 
 }
+.cartaopergunta {
+  text-align: center;
+  padding-top: 20px;
+  margin-left: 0px;
+  margin-right: 0px;
+  background-color: #000000;
+  flex: 1 1 220px;
+  color: #ffffff;
 
+}
