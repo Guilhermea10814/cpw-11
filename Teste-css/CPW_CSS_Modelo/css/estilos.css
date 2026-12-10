@@ -6,19 +6,19 @@ body {
 }
 
 .container {
-    position: relative; /* Referência para o posicionamento absoluto do cabeçalho */
+    position: relative;
     max-width: 1900px;
     margin: 0 auto;
-    padding: 0; /* Removido o padding de 20px para o vídeo encostar ao topo e lados */
+    padding: 0;
 }
 
 .cabecalho {
-    position: absolute; /* Faz a barra flutuar por cima do vídeo */
+    position: absolute;
     top: 0;
     left: 0;
     width: 100%;
-    z-index: 10; /* Mantém os links clicáveis à frente do vídeo */
-    background-color: transparent; /* Remove o fundo branco */
+    z-index: 10;
+    background-color: transparent;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -26,7 +26,7 @@ body {
     padding: 20px 0;
 }
 
-/* Muda a cor dos links do Bootstrap para branco para serem legíveis no vídeo */
+
 .cabecalho .nav-link {
     color: #ffffff !important;
 }
@@ -44,7 +44,7 @@ body {
 
 .videointro1 {
     width: 100%;
-    height: 100vh; /* Ocupa a altura total do ecrã (podes voltar a 90vh se preferires) */
+    height: 100vh;
     object-fit: cover;
     display: block;
 }
@@ -54,6 +54,28 @@ a.nav-link
     justify-content: center;
 
 }
+
+#tipos-drones {
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    margin:0 auto;
+}
+.tipos-drones
+{
+    padding-top: 20px;
+    padding-bottom: 150px;
+    background-color: #ffffff;
+    flex: 1 1 220px;
+    color: #000000;
+    max-width: 1250px;
+    align-items: center;
+      margin:0 auto;
+}
+
+
 
 /* 1. Identidade visual, tipografia e ligações */
 

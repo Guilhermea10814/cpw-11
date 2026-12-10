@@ -13,140 +13,110 @@
 <body>
   <!-- Podes acrescentar classes e substituir os conteúdos. Mantém os id e os atributos data-bs-* e aria-*. -->
   <div class="container">
-  <header id="inicio" class="cabecalho">
-    <nav class="navbar sm:navbar-expand bg-1 fg-2">
-      <div class="container-fluid">
-        <div class="nav-overflow" data-bs-toggle="nav-overflow">
-          <ul class="nav nav-underline">
-            <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="#">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">Features</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">Pricing</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">FAQs</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">About</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">Contact</a>
-            </li>
-          </ul>
+    <header id="inicio" class="cabecalho">
+      <nav class="navbar sm:navbar-expand bg-1 fg-2">
+        <div class="container-fluid">
+          <div class="nav-overflow" data-bs-toggle="nav-overflow">
+            <ul class="nav nav-underline">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">bdbd</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">FAQs</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Contact</a>
+              </li>
+            </ul>
+          </div>
         </div>
-      </div>
-    </nav>
-  </header>
-  <section class="intro">
-    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
-      <div class="carousel-indicators">
-        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
-        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
-      </div>
-      <div class="carousel-inner">
-        <div class="carousel-item active">
-          <video class="videointro1" autoplay muted loop playsinline>
-            <source src="videos/videointro.mp4" type="video/mp4">
-            O teu navegador não suporta video
-          </video>
+      </nav>
+    </header>
+    <section class="intro">
+      <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel" data-bs-pause="false">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
         </div>
-        <div class="carousel-item">
-          <video class="videointro1" autoplay muted loop playsinline>
-            <source src="videos/videointro.mp4" type="video/mp4">
-            O teu navegador não suporta video
-          </video>
-        </div>
-        <div class="carousel-item">
-          <video class="videointro1" autoplay muted loop playsinline>
-            <source src="videos/videointro.mp4" type="video/mp4">
-            O teu navegador não suporta video
-          </video>
-        </div>
-      </div>
-      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
-        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Previous</span>
-      </button>
-      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
-        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Next</span>
-      </button>
-    </div>
-  </section>
-  <main class="pagina">
-    <!-- Trabalha o alinhamento do texto e da imagem neste bloco. -->
-    <section id="destaques" aria-labelledby="titulo-destaques">
-      <h2 id="titulo-destaques">[Três destaques do tema]</h2>
-      <!-- Acrescenta as classes Bootstrap de grelha e de cartão nos elementos que já existem. -->
-      <div class="grelha-destaques">
-        <div class="coluna-destaque">
-          <article class="destaque">
-            <img class="foto-cartao" src="img/destaque-1.png" alt="Imagem provisória do destaque 1">
-            <div class="conteudo-cartao">
-              <h3>[Título do destaque 1]</h3>
-              <p>[Explica em duas frases o que vale a pena descobrir.]</p>
-              <a class="ligacao-cartao" href="#galeria">Explorar a galeria</a>
-            </div>
-          </article>
-        </div>
-        <div class="coluna-destaque">
-          <article class="destaque">
-            <img class="foto-cartao" src="img/destaque-2.png" alt="Imagem provisória do destaque 2">
-            <div class="conteudo-cartao">
-              <h3>[Título do destaque 2]</h3>
-              <p>[Explica em duas frases o que vale a pena descobrir.]</p>
-              <a class="ligacao-cartao" href="#galeria">Explorar a galeria</a>
-            </div>
-          </article>
-        </div>
-        <div class="coluna-destaque">
-          <article class="destaque">
-            <img class="foto-cartao" src="img/destaque-3.png" alt="Imagem provisória do destaque 3">
-            <div class="conteudo-cartao">
-              <h3>[Título do destaque 3]</h3>
-              <p>[Explica em duas frases o que vale a pena descobrir.]</p>
-              <a class="ligacao-cartao" href="#galeria">Explorar a galeria</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="galeria" aria-labelledby="titulo-galeria">
-      <h2 id="titulo-galeria">Galeria</h2>
-      <div id="galeria-tema" class="carousel slide" aria-label="Galeria do tema">
         <div class="carousel-inner">
-          <div class="carousel-item active">
-            <figure class="diapositivo">
-              <img class="foto-galeria" src="img/destaque-1.png" alt="Imagem provisória do destaque 1">
-              <figcaption>[Legenda da imagem 1]</figcaption>
-            </figure>
+          <div class="carousel-item active" data-bs-interval="35000">
+            <video class="videointro1" autoplay muted playsinline>
+              <source src="videos/videointro.mp4" type="video/mp4">
+              O teu navegador não suporta video
+            </video>
           </div>
-          <div class="carousel-item">
-            <figure class="diapositivo">
-              <img class="foto-galeria" src="img/destaque-2.png" alt="Imagem provisória do destaque 2">
-              <figcaption>[Legenda da imagem 2]</figcaption>
-            </figure>
+          <div class="carousel-item" data-bs-interval="24000">
+            <video class="videointro1" autoplay muted playsinline>
+              <source src="videos/videointro2.mp4" type="video/mp4">
+              O teu navegador não suporta video
+            </video>
           </div>
-          <div class="carousel-item">
-            <figure class="diapositivo">
-              <img class="foto-galeria" src="img/destaque-3.png" alt="Imagem provisória do destaque 3">
-              <figcaption>[Legenda da imagem 3]</figcaption>
-            </figure>
+          <div class="carousel-item" data-bs-interval="21000">
+            <video class="videointro1" autoplay muted playsinline>
+              <source src="videos/videointro3.mp4" type="video/mp4">
+              O teu navegador não suporta video
+            </video>
           </div>
         </div>
-        <div class="controlos-galeria">
-          <button type="button" data-bs-target="#galeria-tema" data-bs-slide="prev">Anterior</button>
-          <button type="button" data-bs-target="#galeria-tema" data-bs-slide="next">Seguinte</button>
-        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
       </div>
     </section>
+    <section id="tipos-drones" aria-labelledby="titulo-tipos-drones">
+      <article class="tipos-drones">
+        <h2 id="titulo-tipos-drones">Tipos de Drones</h2>
+        <div class="row g-3">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100">
+              <img id="galaxias-Messier-64" src="img/drone de salvamento dji matrice 30t.png"
+                class="card-img-top img-fluid"
+                alt="Imagem da galáxia Messier 64, também conhecida como Galáxia do Olho Negro.">
+              <div class="card-body">
+                <h2 class="card-title h5">Galáxias</h2>
+                <p class="card-text">Descobre as galáxias e o seu papel no universo.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100">
+              <img id="galaxias-Messier-64" src="img/drone fotografico dji mini 3.png"
+                class="card-img-top img-fluid"
+                alt="Imagem da galáxia Messier 64, também conhecida como Galáxia do Olho Negro.">
+              <div class="card-body">
+                <h2 class="card-title h5">Galáxias</h2>
+                <p class="card-text">Descobre as galáxias e o seu papel no universo.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100">
+              <img id="galaxias-Messier-64" src="img/drone fpv.png"
+                class="card-img-top img-fluid"
+                alt="Imagem da galáxia Messier 64, também conhecida como Galáxia do Olho Negro.">
+              <div class="card-body">
+                <h2 class="card-title h5">Galáxias</h2>
+                <p class="card-text">Descobre as galáxias e o seu papel no universo.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </article>
 
+      
+    </section>
     <section id="duvidas" aria-labelledby="titulo-duvidas">
       <h2 id="titulo-duvidas">Perguntas frequentes</h2>
       <div class="accordion" id="perguntas">
@@ -185,13 +155,13 @@
         </div>
       </div>
     </section>
-  </main>
+    </main>
 
-  <footer class="rodape">
-    <p>[Nome do site] · [Autor/a]</p>
-    <p>[Créditos das imagens: autor e origem, ou indicação de fotografia própria.]</p>
-    <a href="#inicio">Voltar ao início</a>
-  </footer>
+    <footer class="rodape">
+      <p>[Nome do site] · [Autor/a]</p>
+      <p>[Créditos das imagens: autor e origem, ou indicação de fotografia própria.]</p>
+      <a href="#inicio">Voltar ao início</a>
+    </footer>
   </div>
 
   <video id="video-background" autoPlay muted loop playsInline>
