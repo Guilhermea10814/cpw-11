@@ -79,11 +79,43 @@ a.nav-link
     justify-content: center;
     text-align: center;
     align-items: center;
+
 }
 .tipoComprar{
     align-items: center;
-}
+    background-color: #ffffff;
+    border-radius: 16px;
 
+}
+.comprar
+{
+
+}
+#titolo-duvidas
+{
+
+}
+.tipocomprar
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.tipoComprar .accordion 
+{
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+}
+#titulo-tipos-drones,
+#titulo-duvidas 
+{
+  margin-top: 1rem;
+  margin-bottom: 20px ;
+  text-align: center;
+
+}
 
 
 
