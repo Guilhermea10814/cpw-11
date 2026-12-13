@@ -87,6 +87,7 @@ a.nav-link
     border-radius: 16px;
 
 }
+
 .comprar
 {
 
@@ -94,6 +95,10 @@ a.nav-link
 #titolo-duvidas
 {
 
+}
+
+.cartao1{
+    background-color: #bc9797;
 }
 .tipocomprar
 {
@@ -115,6 +120,141 @@ a.nav-link
   margin-bottom: 20px ;
   text-align: center;
 
+}
+.mavic4pro
+{
+    background-color: #54597b;
+    margin-bottom: 20px;
+}
+.neo2
+{
+    background-color: #a49c6c;
+    margin-bottom: 20px;
+}
+.avata
+{
+    background-color: #5e5d5a;
+    margin-bottom: 20px;
+}
+.agrast100
+{
+    background-color: #556e59;
+    margin-bottom: 20px;
+}
+.matrice5t
+{
+    background-color: #d7a4a4;
+    margin-bottom: 20px;
+}
+
+/* 1. Mavic 4 Pro (#54597b) */
+.mavic4pro .accordion-item {
+  background-color: #3b3f57; 
+  border: 1px solid #4a4f6d;
+}
+.mavic4pro .accordion-button {
+  background-color: #3b3f57;
+  color: #f8fafc;
+}
+.mavic4pro .accordion-button:hover {
+  background-color: #4a4f6d;
+}
+.mavic4pro .accordion-button::after {
+  filter: brightness(0) invert(1);
+}
+.mavic4pro .accordion-body {
+  background-color: #2b2e40;
+  color: #cbd5e1;
+}
+
+/* 2. Neo 2 (#a49c6c) */
+.neo2 .accordion-item {
+  background-color: #877f54; 
+  border: 1px solid #9a9160;
+}
+.neo2 .accordion-button {
+  background-color: #877f54;
+  color: #f8fafc;
+}
+.neo2 .accordion-button:hover {
+  background-color: #9a9160;
+}
+.neo2 .accordion-button::after {
+  filter: brightness(0) invert(1);
+}
+.neo2 .accordion-body {
+  background-color: #6a6341;
+  color: #f1f5f9;
+}
+
+/* 3. Avata (#5e5d5a) */
+.avata .accordion-item {
+  background-color: #444341; 
+  border: 1px solid #52514e;
+}
+.avata .accordion-button {
+  background-color: #444341;
+  color: #f8fafc;
+}
+.avata .accordion-button:hover {
+  background-color: #52514e;
+}
+.avata .accordion-button::after {
+  filter: brightness(0) invert(1);
+}
+.avata .accordion-body {
+  background-color: #2e2d2b;
+  color: #cbd5e1;
+}
+
+/* 4. Agras T100 (#556e59) */
+.agrast100 .accordion-item {
+  background-color: #3f5242; 
+  border: 1px solid #4c6250;
+}
+.agrast100 .accordion-button {
+  background-color: #3f5242;
+  color: #f8fafc;
+}
+.agrast100 .accordion-button:hover {
+  background-color: #4c6250;
+}
+.agrast100 .accordion-button::after {
+  filter: brightness(0) invert(1);
+}
+.agrast100 .accordion-body {
+  background-color: #2c382e;
+  color: #cbd5e1;
+}
+
+/* 5. Matrice 5T (#d7a4a4) */
+.matrice5t .accordion-item {
+  background-color: #bd8686; 
+  border: 1px solid #ca9494;
+}
+.matrice5t .accordion-button {
+  background-color: #bd8686;
+  color: #ffffff;
+}
+.matrice5t .accordion-button:hover {
+  background-color: #ca9494;
+}
+.matrice5t .accordion-button::after {
+  filter: brightness(0) invert(1);
+}
+.matrice5t .accordion-body {
+  background-color: #9c6c6c;
+  color: #ffffff;
+}
+.accordion-button:focus {
+  outline: none;
+  box-shadow: none;
+}
+.h2perguntas
+{
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 20px;
 }
 
 
