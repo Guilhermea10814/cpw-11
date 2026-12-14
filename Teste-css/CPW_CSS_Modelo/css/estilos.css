@@ -145,9 +145,8 @@ a.nav-link
     margin-bottom: 20px;
     padding: 20px;
 }
-.matrice5t
-{
-    background-color: #d7a4a4;
+.matrice5t {
+    background-color: #858C92;
     margin-bottom: 20px;
     padding: 20px;
 }
@@ -262,30 +261,37 @@ a.nav-link
 
 /* 5. Matrice 5T (#d7a4a4) */
 .matrice5t .accordion-item {
-  background-color: #bd8686; 
-  border: 1px solid #ca9494;
+  background-color: #858C92;
+  border: 1px solid #969DA3;
 }
-.drone-indostrial-matric-5t{
-  background-color: #bd8686;
+
+.drone-indostrial-matric-5t {
+  background-color: #858C92;
   border-radius: 20px;
 }
-#drone-indostrial-matric-5t{
+
+#drone-indostrial-matric-5t {
   border-radius: 20px;
 }
+
 .matrice5t .accordion-button {
-  background-color: #bd8686;
+  background-color: #858C92;
   color: #ffffff;
 }
+
 .matrice5t .accordion-button:hover {
-  background-color: #ca9494;
+  background-color: #747C83;
 }
+
 .matrice5t .accordion-button::after {
   filter: brightness(0) invert(1);
 }
+
 .matrice5t .accordion-body {
-  background-color: #9c6c6c;
+  background-color: #626B72;
   color: #ffffff;
 }
+
 .accordion-button:focus {
   outline: none;
   box-shadow: none;
