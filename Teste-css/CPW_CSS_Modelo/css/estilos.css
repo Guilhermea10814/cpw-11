@@ -125,32 +125,44 @@ a.nav-link
 {
     background-color: #54597b;
     margin-bottom: 20px;
+    padding: 20px;
 }
 .neo2
 {
     background-color: #a49c6c;
     margin-bottom: 20px;
+    padding: 20px;
 }
 .avata
 {
     background-color: #5e5d5a;
     margin-bottom: 20px;
+    padding: 20px;
 }
 .agrast100
 {
     background-color: #556e59;
     margin-bottom: 20px;
+    padding: 20px;
 }
 .matrice5t
 {
     background-color: #d7a4a4;
     margin-bottom: 20px;
+    padding: 20px;
 }
 
 /* 1. Mavic 4 Pro (#54597b) */
 .mavic4pro .accordion-item {
   background-color: #3b3f57; 
   border: 1px solid #4a4f6d;
+}
+.drone-fotografico-dji-mavic-4-pro{
+  border-radius: 16px;
+  background-color: #3b3f57; 
+}
+#drone-fotografico-dji-mavic-4-pro{
+  border-radius: 16px;
 }
 .mavic4pro .accordion-button {
   background-color: #3b3f57;
@@ -172,6 +184,13 @@ a.nav-link
   background-color: #877f54; 
   border: 1px solid #9a9160;
 }
+.drone-viagen-neo-2{
+  background-color: #877f54;
+  border-radius: 20px;
+}
+#drone-viagen-neo-2{
+  border-radius: 20px;
+}
 .neo2 .accordion-button {
   background-color: #877f54;
   color: #f8fafc;
@@ -191,6 +210,13 @@ a.nav-link
 .avata .accordion-item {
   background-color: #444341; 
   border: 1px solid #52514e;
+}
+.drone-fpv-avata{
+  background-color: #444341;
+  border-radius: 20px;
+}
+#drone-fpv-avata{
+  border-radius: 20px;
 }
 .avata .accordion-button {
   background-color: #444341;
@@ -212,6 +238,13 @@ a.nav-link
   background-color: #3f5242; 
   border: 1px solid #4c6250;
 }
+.drone-agricula-agras-t100{
+  background-color: #3f5242;
+  border-radius: 20px;
+}
+#drone-agricula-agras-t100{
+  border-radius: 20px;
+}
 .agrast100 .accordion-button {
   background-color: #3f5242;
   color: #f8fafc;
@@ -231,6 +264,13 @@ a.nav-link
 .matrice5t .accordion-item {
   background-color: #bd8686; 
   border: 1px solid #ca9494;
+}
+.drone-indostrial-matric-5t{
+  background-color: #bd8686;
+  border-radius: 20px;
+}
+#drone-indostrial-matric-5t{
+  border-radius: 20px;
 }
 .matrice5t .accordion-button {
   background-color: #bd8686;
