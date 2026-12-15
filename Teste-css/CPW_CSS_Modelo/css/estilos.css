@@ -261,12 +261,12 @@ a.nav-link
 
 /* 5. Matrice 5T (#d7a4a4) */
 .matrice5t .accordion-item {
-  background-color: #858C92;
-  border: 1px solid #969DA3;
+  background-color: #5c636a;
+  border: 1px solid #6d757d;
 }
 
 .drone-indostrial-matric-5t {
-  background-color: #858C92;
+  background-color: #5c636a;
   border-radius: 20px;
 }
 
@@ -275,12 +275,12 @@ a.nav-link
 }
 
 .matrice5t .accordion-button {
-  background-color: #858C92;
+  background-color: #5c636a;
   color: #ffffff;
 }
 
 .matrice5t .accordion-button:hover {
-  background-color: #747C83;
+  background-color: #4d545b;
 }
 
 .matrice5t .accordion-button::after {
@@ -288,7 +288,7 @@ a.nav-link
 }
 
 .matrice5t .accordion-body {
-  background-color: #626B72;
+  background-color: #3f454b;
   color: #ffffff;
 }
 
@@ -302,27 +302,41 @@ a.nav-link
     text-align: center;
     margin-bottom: 20px;
 }
-
-
-
-/* 1. Identidade visual, tipografia e ligações */
-
-/* 2. Espaçamento, margens, limites e áreas da página */
-
-/* 3. Apresentação com Flexbox */
-
-/* 4. Grelha e cartões */
-
-/* 5. Imagens e legendas */
-
-#video-background {
-    position:fixed;
-  min-width: 100%; 
-  min-height: 100%;
-  z-index: -1;
+.rodape {
+  background-color: #1a1d20;
+  color: #ffffff;
+  text-align: center;
+  padding: 40px 16px;
+  margin-top: 40px;
+  border-top: 3px solid #0d6efd;
 }
 
+.rodape p {
+  margin:  8px 0;
+  font-size: 15px;
+  color: #adb5bd;
+}
 
-/* 6. Navbar, perguntas e controlos da galeria */
+/* Destaque para a primeira linha (Drones · Guilherme...) */
+.rodape p:first-of-type {
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 20px;
+}
 
-/* 7. Estados de interação e ajustes para diferentes ecrãs */
+/* Estilo do link "Voltar ao início" em formato de botão */
+.rodape a {
+
+  margin-top: 19px;
+  padding: 8px 19px;
+  background-color: #0d6efd;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.rodape a:hover {
+  background-color: #0b5ed7;
+}
