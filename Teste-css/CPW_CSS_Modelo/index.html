@@ -13,27 +13,33 @@
 <body>
   <div class="container">
     <header id="inicio" class="cabecalho">
-      <nav class="navbar sm:navbar-expand bg-1 fg-2">
+      <nav class="navbar navbar-expand">
         <div class="container-fluid">
-          <div class="nav-overflow" data-bs-toggle="nav-overflow">
-            <ul class="nav nav-underline">
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">Home</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#tipos-drones">Tipos de drones</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#titulo-duvidas">O que comprar</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#drones-profissionais">Drones profissionais</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#">Drones</a>
-              </li>
-            </ul>
-          </div>
+          <ul class="nav nav-underline">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#tipos-drones">Tipos de drones</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#titulo-duvidas" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                O que comprar
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item" href="#titulo-duvidas">Guia: O que comprar</a></li>
+                <li>
+                  <hr class="dropdown-divider">
+                </li>
+                <li><a class="dropdown-item" href="#drones-profissionais">Drones profissionais</a></li>
+                <li><a class="dropdown-item" href="#Drones-de-Fotografia-amador">Fotografia amador</a></li>
+                <li><a class="dropdown-item" href="#drones-fpv">Drones FPV</a></li>
+                <li><a class="dropdown-item" href="#drones-agricolas">Drones agrícolas</a></li>
+                <li><a class="dropdown-item" href="#drones-industriais">Drones industriais</a></li>
+              </ul>
+            </li>
+          </ul>
         </div>
       </nav>
     </header>
@@ -123,8 +129,11 @@
     </section>
     <section id="comprar" aria-labelledby="titulo-duvidas">
       <article class="comprar">
-        <h2 id="titulo-duvidas">Que tipo de drone comprar?</h2>
-        <div class="row g-3 tipoComprar mavic4pro">
+        <div class="cabecalho-comprar">
+          <h2 id="titulo-duvidas">Que tipo de drone comprar?</h2>
+          <p>Explora as nossas recomendações e tira todas as dúvidas antes de escolheres o teu próximo equipamento.</p>
+        </div>
+        <div class="row g-3 tipoComprar mavic4pro" id="drones-profissionais">
           <div class="col-4">
             <article class="card h-100 drone-fotografico-dji-mavic-4-pro">
               <img id="drone-fotografico-dji-mavic-4-pro" src="img/dji mavic 4 pro.png" class="card-img-top img-fluid"
@@ -186,7 +195,7 @@
             </div>
           </div>
         </div>
-        <div class="row g-3 tipoComprar neo2">
+        <div class="row g-3 tipoComprar neo2" id="Drones-de-Fotografia-amador">
           <div class="col-8">
             <h2 class="h2perguntas">Drones de Fotografia amador e viagens</h2>
             <div class="accordion" id="perguntas">
@@ -243,7 +252,7 @@
             </article>
           </div>
         </div>
-        <div class="row g-3 tipoComprar avata">
+        <div class="row g-3 tipoComprar avata" id="drones-fpv">
           <div class="col-4">
             <article class="card h-100 drone-fpv-avata">
               <img id="drone-fpv-avata" src="img/dji avata.png" class="card-img-top img-fluid"
@@ -303,7 +312,7 @@
             </div>
           </div>
         </div>
-        <div class="row g-3 tipoComprar agrast100">
+        <div class="row g-3 tipoComprar agrast100" id="drones-agricolas">
           <div class="col-8">
             <h2 class="h2perguntas">Drones agrícolas</h2>
             <div class="accordion" id="perguntas">
@@ -361,7 +370,7 @@
             </article>
           </div>
         </div>
-        <div class="row g-3 tipoComprar matrice5t">
+        <div class="row g-3 tipoComprar matrice5t" id="drones-indostriais">
           <div class="col-4">
             <article class="card h-100 drone-indostrial-matric-5t">
               <img id="drone-indostrial-matric-5t" src="img/dji marice 5t.png" class="card-img-top img-fluid"
@@ -422,7 +431,7 @@
         </div>
       </article>
     </section>
-    </main>
+
 
     <footer class="rodape">
       <p>Drones · [Guilherme Lopes Costa]</p>
