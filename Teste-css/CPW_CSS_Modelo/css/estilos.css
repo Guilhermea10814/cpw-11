@@ -108,11 +108,6 @@ a.nav-link {
   justify-content: center;
   align-items: center;
 }
-
-.cartao1 {
-  background-color: #bc9797;
-}
-
 .h2perguntas {
   color: #ffffff;
   text-align: center;
@@ -130,7 +125,77 @@ a.nav-link {
   box-shadow: none;
 }
 
-/* ===== 1. Drones Profissionais — Mavic 4 Pro (#54597b) ===== */
+
+/* ===== Cartão "Que tipo de drone comprar?" ===== */
+.comprar > .card {
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.comprar > .card .card-body {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 20px 10px;
+}
+
+.cabecalho-comprar {
+  margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.cabecalho-comprar h2 {
+  color: #111827;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.cabecalho-comprar p {
+  color: #4b5563;
+  font-size: 16px;
+  margin-bottom: 0;
+}
+
+.comprar > .card .card-title {
+  color: #111827;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.comprar > .card .card-text {
+  color: #4b5563;
+  font-size: 15px;
+  line-height: 1.65;
+  margin-bottom: 24px;
+}
+
+.comprar > .card .card-text strong {
+  color: #111827;
+}
+.botao-dji {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #ffffff;
+  color: #111827;
+  text-decoration: none;
+  font-weight: 500;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+}
+
+.botao-dji:hover {
+  background-color: #111827;
+  color: #ffffff;
+  border-color: #111827;
+}
+
+/* ===== 1. Drones Profissionais — Mavic 4 Pro ===== */
 .mavic4pro {
   background-color: #54597b;
   margin-bottom: 20px;
@@ -169,7 +234,7 @@ a.nav-link {
   color: #cbd5e1;
 }
 
-/* ===== 2. Fotografia Amador e Viagens — Neo 2 (#a49c6c) ===== */
+/* ===== 2. Fotografia Amador e Viagens — Neo 2 ===== */
 .neo2 {
   background-color: #a49c6c;
   margin-bottom: 20px;
@@ -208,7 +273,7 @@ a.nav-link {
   color: #f1f5f9;
 }
 
-/* ===== 3. Drones FPV — Avata (#5e5d5a) ===== */
+/* ===== 3. Drones FPV — Avata ===== */
 .avata {
   background-color: #5e5d5a;
   margin-bottom: 20px;
@@ -247,7 +312,7 @@ a.nav-link {
   color: #cbd5e1;
 }
 
-/* ===== 4. Drones Agrícolas — Agras T100 (#556e59) ===== */
+/* ===== 4. Drones Agrícolas — Agras T100 ===== */
 .agrast100 {
   background-color: #556e59;
   margin-bottom: 20px;
@@ -286,7 +351,7 @@ a.nav-link {
   color: #cbd5e1;
 }
 
-/* ===== 5. Drones Industriais — Matrice 5T (#858C92) ===== */
+/* ===== 5. Drones Industriais — Matrice 5T ===== */
 .matrice5t {
   background-color: #858C92;
   margin-bottom: 20px;
@@ -368,83 +433,4 @@ a.nav-link {
   background-color: #111827;
   color: #ffffff;
   border-color: #111827;
-}
-
-
-
-
-
-
-.botao-dji {
-  display: inline-block;
-  padding: 10px 20px;
-  background-color: #ffffff;
-  color: #111827;
-  text-decoration: none;
-  font-weight: 500;
-  border: 1px solid #dee2e6;
-  border-radius: 6px;
-}
-
-.botao-dji:hover {
-  background-color: #111827;
-  color: #ffffff;
-  border-color: #111827;
-}
-
-
-
-
-
-/* ===== Cartão "Que tipo de drone comprar?" ===== */
-.comprar > .card {
-  background-color: #ffffff;
-  border: 1px solid #dee2e6;
-  border-radius: 16px;
-  padding: 20px;
-  margin-bottom: 20px;
-  text-align: center;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
-}
-
-.comprar > .card .card-body {
-  max-width: 850px;
-  margin: 0 auto;
-  padding: 20px 10px;
-}
-
-.cabecalho-comprar {
-  margin-bottom: 24px;
-  padding-bottom: 18px;
-  border-bottom: 1px solid #dee2e6;
-}
-
-.cabecalho-comprar h2 {
-  color: #111827;
-  font-weight: 700;
-  margin-top: 0;
-  margin-bottom: 10px;
-}
-
-.cabecalho-comprar p {
-  color: #4b5563;
-  font-size: 16px;
-  margin-bottom: 0;
-}
-
-.comprar > .card .card-title {
-  color: #111827;
-  font-weight: 600;
-  margin-bottom: 12px;
-}
-
-.comprar > .card .card-text {
-  color: #4b5563;
-  font-size: 15px;
-  line-height: 1.65;
-  margin-bottom: 24px;
-}
-
-.comprar > .card .card-text strong {
-  color: #111827;
 }
